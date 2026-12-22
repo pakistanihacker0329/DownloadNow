@@ -1,0 +1,16 @@
+[project]
+name = "download-now"
+version = "1.0.0"
+description = "Video Downloader by Muhammad Faizan"
+dependencies = [
+    "flet",
+    "yt-dlp",
+]
+
+[tool.flet.android]
+permissions = [
+    "android.permission.INTERNET",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.MANAGE_EXTERNAL_STORAGE",
+]
